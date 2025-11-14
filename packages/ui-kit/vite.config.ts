@@ -1,9 +1,9 @@
-import { defineConfig } from "vite";
+import { defineConfig, PluginOption } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react() as PluginOption],
   build: {
     lib: {
       entry: path.resolve(__dirname, "src/index.ts"),
@@ -19,6 +19,12 @@ export default defineConfig({
           "react-dom": "ReactDOM",
         },
       },
+    },
+    sourcemap: true,
+  },
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "src"),
     },
   },
 });
