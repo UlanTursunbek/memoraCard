@@ -1,0 +1,23 @@
+{
+  "name": "@memora-card/ui-kit",
+  "version": "0.0.1",
+  "private": false,
+  "type": "module",
+  "main": "./dist/ui-kit.umd.js",
+  "module": "./dist/ui-kit.es.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "memora-card",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web-app run dev",
+    "build:web": "npm --workspace apps/web-app run build",
+    "dev:uikit": "npm --workspace packages/ui-kit run dev",
+    "build:uikit": "npm --workspace packages/ui-kit run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "volta": {
+    "node": "22.21.1"
+  }
+}
